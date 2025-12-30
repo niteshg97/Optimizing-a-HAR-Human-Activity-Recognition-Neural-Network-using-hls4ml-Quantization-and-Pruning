@@ -18,7 +18,7 @@ The workflow combines **TensorFlow**, **TensorFlow Model Optimization Toolkit (T
 
 ---
 
-## 🎯 Objectives  
+## Objectives  
 
 Develop a lightweight, high-accuracy ML model for HAR  
 Integrate **quantization**, **pruning**, and **model decomposition** techniques  
