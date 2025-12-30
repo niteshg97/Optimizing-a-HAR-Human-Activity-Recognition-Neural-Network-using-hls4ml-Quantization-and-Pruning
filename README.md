@@ -1,4 +1,4 @@
-# 🧠 Human Activity Recognition (HAR) — Model Compression & FPGA Deployment using hls4ml 🚀  
+# Human Activity Recognition (HAR) — Model Compression & FPGA Deployment using hls4ml 🚀  
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)
@@ -7,7 +7,7 @@
 
 ---
 
-## 🏗️ Project Overview  
+##  Project Overview  
 
 This project presents a **novel approach to model compression and FPGA deployment** for a **Human Activity Recognition (HAR)** model using **quantization**, **pruning**, and **decomposition techniques**. This project optimizes a Keras HAR neural
 network using 16-bit quantization and 80% pruning. The result is a low-latency, low-power design ideal
@@ -20,27 +20,27 @@ The workflow combines **TensorFlow**, **TensorFlow Model Optimization Toolkit (T
 
 ## 🎯 Objectives  
 
-✅ Develop a lightweight, high-accuracy ML model for HAR  
-✅ Integrate **quantization**, **pruning**, and **model decomposition** techniques  
-✅ Achieve **FPGA synthesis** using `hls4ml` for hardware efficiency  
-✅ Analyze **accuracy vs. latency vs. resource utilization** trade-offs  
+Develop a lightweight, high-accuracy ML model for HAR  
+Integrate **quantization**, **pruning**, and **model decomposition** techniques  
+Achieve **FPGA synthesis** using `hls4ml` for hardware efficiency  
+Analyze **accuracy vs. latency vs. resource utilization** trade-offs  
 
 ---
 
-## ⚙️ Tools & Frameworks Used  
+## Tools & Frameworks Used  
 
 | Tool / Framework | Purpose |
 |------------------|----------|
-| 🧩 **TensorFlow / Keras** | Model training and evaluation |
-| ✂️ **TensorFlow Model Optimization Toolkit** | Model pruning & quantization |
-| ⚡ **hls4ml** | High-Level Synthesis for FPGA deployment |
-| 📊 **scikit-learn & NumPy** | Data preprocessing and evaluation |
-| 💾 **Vivado HLS / Vitis HLS (optional)** | FPGA synthesis and simulation |
-| ☁️ **Google Colab** | Training and HLS conversion environment |
+|  **TensorFlow / Keras** | Model training and evaluation |
+| **TensorFlow Model Optimization Toolkit** | Model pruning & quantization |
+| **hls4ml** | High-Level Synthesis for FPGA deployment |
+| **scikit-learn & NumPy** | Data preprocessing and evaluation |
+| **Vivado HLS / Vitis HLS (optional)** | FPGA synthesis and simulation |
+| **Google Colab** | Training and HLS conversion environment |
 
 ---
 
-## 🧠 Model Architecture  
+## Model Architecture  
 
 | Layer | Type | Output Shape | Activation |
 |--------|------|---------------|-------------|
@@ -54,27 +54,27 @@ The workflow combines **TensorFlow**, **TensorFlow Model Optimization Toolkit (T
 
 ---
 
-## 🧮 Methodology  
+## Methodology  
 
-### 🔹 Phase 1 — Baseline Training  
+### Phase 1 — Baseline Training  
 - Trained the model using Keras on the UCI HAR dataset  
 - Achieved **95.18% accuracy** on test data  
 
-### 🔹 Phase 2 — Quantization  
+### Phase 2 — Quantization  
 - Converted model to **fixed-point precision (`ap_fixed<16,6>`)**  
 - Verified minimal loss in accuracy  
 
-### 🔹 Phase 3 — Pruning & Fine-Tuning  
+###  Phase 3 — Pruning & Fine-Tuning  
 - Applied **80% pruning** using TensorFlow MOT  
 - Fine-tuned model to recover accuracy  
 
-### 🔹 Phase 4 — hls4ml Conversion  
+### Phase 4 — hls4ml Conversion  
 - Converted the optimized model into an FPGA-compatible HLS project  
 - Compiled and tested **C-simulation** successfully  
 
 ---
 
-## 📊 Performance Summary  
+## Performance Summary  
 
 | Configuration | Reuse Factor | Accuracy | Latency | Resource Usage |
 |----------------|--------------|-----------|----------|----------------|
@@ -85,7 +85,7 @@ The workflow combines **TensorFlow**, **TensorFlow Model Optimization Toolkit (T
 
 ---
 
-## ⚡ FPGA Configuration  
+## FPGA Configuration  
 
 | Parameter | Value |
 |------------|--------|
@@ -97,7 +97,7 @@ The workflow combines **TensorFlow**, **TensorFlow Model Optimization Toolkit (T
 
 ---
 
-## 📁 Repository Structure  
+## Repository Structure  
 
 ```bash
 .
@@ -112,7 +112,7 @@ The workflow combines **TensorFlow**, **TensorFlow Model Optimization Toolkit (T
 
 ---
 ```
-## 🚀 Quick Start (Google Colab)
+##  Quick Start (Google Colab)
 
 ```bash
 
@@ -125,23 +125,16 @@ execute Optimizing_a_HAR_Neural_Network.ipynb
 
 ```
 
-## 🧩 Key Learnings  
-
-- ⚙️ **Fixed-point quantization** can significantly reduce FPGA latency and area with minimal accuracy drop.  
-- ✂️ **Structured pruning (up to 80%)** improves synthesis efficiency without heavy accuracy degradation.  
-- 🧮 **Removing or linearizing Softmax** before `hls4ml` conversion prevents C++ compile issues (`implementation` field mismatch).  
-- 🤝 **Combining compression and hardware co-design** yields real-time performance on embedded devices.  
 
 
-
-## 🙌 Acknowledgements  
+## Acknowledgements  
 
 - [UCI HAR Dataset](https://archive.ics.uci.edu/ml/datasets/Human+Activity+Recognition+Using+Smartphones)  
 - [hls4ml — FastMachineLearning Project](https://github.com/fastmachinelearning/hls4ml)  
 - [TensorFlow Model Optimization Toolkit](https://www.tensorflow.org/model_optimization)  
 - [Google Colab](https://colab.research.google.com)  
 
-## 👨‍💻 Author  
+## Author  
 
 **Nitesh Kumar**  
 📧 niteshk.ug23.ee@nitp.ac.in  
