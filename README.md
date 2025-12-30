@@ -1,4 +1,4 @@
-# Human Activity Recognition (HAR) — Model Compression & FPGA Deployment using hls4ml 🚀  
+# Human Activity Recognition (HAR) — Model Compression & FPGA Deployment using hls4ml  
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)
