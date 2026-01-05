@@ -11,7 +11,7 @@
 
 ---
 
-<img width="810" height="810" alt="Anomaly_detection_ images-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/e8e7ece7-a8d1-49bc-be4c-42788e9089e2" />
+<img width="810" height="810" alt="Anomaly_detection_ image" src="https://github.com/user-attachments/assets/e8e7ece7-a8d1-49bc-be4c-42788e9089e2" />
 
 ---
 
