@@ -1,9 +1,17 @@
 # Human Activity Recognition (HAR) — Model Compression & FPGA Deployment using hls4ml  
 
-![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)
-![hls4ml](https://img.shields.io/badge/hls4ml-FPGA--Optimized-green.svg)
+![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
+![Xilinx](https://img.shields.io/badge/Hardware-Xilinx%20FPGA-red.svg)
+![Vivado](https://img.shields.io/badge/Tool-Xilinx%20Vivado-red.svg)
+![TinyML](https://img.shields.io/badge/Domain-Edge%20AI%20%2F%20TinyML-blueviolet.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
+
+---
+
+<img width="810" height="810" alt="Anomaly_detection_ images-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/e8e7ece7-a8d1-49bc-be4c-42788e9089e2" />
 
 ---
 
@@ -71,6 +79,12 @@ Analyze **accuracy vs. latency vs. resource utilization** trade-offs
 ### Phase 4 — hls4ml Conversion  
 - Converted the optimized model into an FPGA-compatible HLS project  
 - Compiled and tested **C-simulation** successfully  
+
+---
+
+<img width="810" height="810" alt="Anomaly_detection_ images-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/fe1d9b03-93d4-48a2-b407-bf557aa16a2b" />
+
+
 
 ---
 
