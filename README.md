@@ -1,4 +1,4 @@
-# Human Activity Recognition (HAR) — Model Compression & FPGA Deployment using hls4ml  
+# Real-time edge AI (HAR) — Model Compression & FPGA Deployment using hls4ml  
 
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
