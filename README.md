@@ -11,7 +11,7 @@
 
 ---
 
-<img width="810" height="810" alt="Anomaly_detection_ image" src="https://github.com/user-attachments/assets/e8e7ece7-a8d1-49bc-be4c-42788e9089e2" />
+<img width="800" height="400" alt="Anomaly_detection_ image" src="https://github.com/user-attachments/assets/e8e7ece7-a8d1-49bc-be4c-42788e9089e2" />
 
 ---
 
@@ -82,7 +82,7 @@ Analyze **accuracy vs. latency vs. resource utilization** trade-offs
 
 ---
 
-<img width="810" height="810" alt="Anomaly_detection_ images-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/fe1d9b03-93d4-48a2-b407-bf557aa16a2b" />
+<img width="810" height="410" alt="Anomaly_detection_ images-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/fe1d9b03-93d4-48a2-b407-bf557aa16a2b" />
 
 
 
